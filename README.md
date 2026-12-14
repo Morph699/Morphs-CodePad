@@ -22,8 +22,3 @@ Long source files (3,000 to 8,000+ lines) often cause severe mobile browser stut
 * **Mobile-First Monospace Editor:** Synchronized line-number gutter, **Copy Tab**, **Indent**, and an in-app **Jump to Line** modal with numeric keypad support.
 * **Reliable Export Anywhere:** Uses Native Share Sheet, local Blob downloads on desktop/mobile browsers, and an HTTPS DownloadManager bridge for compiled Android WebView APKs.
 * **10 Themes + Custom Theme Mixer:** Includes 10 high-contrast themes (defaulting to *Nordic Frost*) plus **Theme #11 Custom Theme Mixer** to blend any two themes in real time, 4 typography scales (`11px`–`17px`), **Hardware Notch Shield**, **Compact Full-Screen Mode**, and a zero-reload **In-Memory Factory Reset**.
-
----
-
-#### **Short Tagline / Summary (For App Stores or Cards)**
-> *A lightweight, lag-free multi-block code editor and assembler. Automatically splits large HTML, PowerShell, and JS files by `[BLOCK X OF Y]` markers into fast, editable tabs with Smart Replace, block insertion/re-indexing, custom delimiter tools, and 10+ customizable themes.*
